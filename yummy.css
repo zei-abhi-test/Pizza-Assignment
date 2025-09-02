@@ -1,0 +1,13 @@
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: orange;
+    font-size: medium;
+}
+p {
+    margin: 10px 0;
+    line-height: 1.5;
+    font-size: medium;
+    color: #333;
+}
